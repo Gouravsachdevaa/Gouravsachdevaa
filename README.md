@@ -2,7 +2,7 @@
 
 **SOC Analyst · Threat Hunter · Penetration Tester**
 
-4.5+ years across blue team operations and offensive security — investigating incidents, building detection capability, and finding what defenders miss.
+5+ years across blue team operations and offensive security — investigating incidents, building detection capability, and finding what defenders miss.
 
 📍 Gurugram, India · 📧 gouravsachdeva25157@gmail.com · 💼 [LinkedIn](https://linkedin.com/in/gourav-kumar-40a8101bb) · 📄 [Resume](./resume.pdf)
 
