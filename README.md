@@ -1,6 +1,6 @@
 # Hi, I'm Gourav Kumar 👋
 
-**SOC Analyst · Threat Hunter · Penetration Tester**
+**SOC Analyst · Threat Hunter · Security Consultant**
 
 5+ years across blue team operations and offensive security — investigating incidents, building detection capability, and finding what defenders miss.
 
