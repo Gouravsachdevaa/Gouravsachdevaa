@@ -2,10 +2,10 @@
 
 # 👋 GOURAV KUMAR
 
-### SOC Analyst · Threat Hunter · Penetration Tester
+### SOC Analyst · Threat Hunter · Security Consultant
 
 [![SOC](https://img.shields.io/badge/SOC-L2-1F6FEB?style=for-the-badge&logoColor=white)]()
-[![Experience](https://img.shields.io/badge/Experience-4.5%2B%20Years-2EA043?style=for-the-badge&logoColor=white)]()
+[![Experience](https://img.shields.io/badge/Experience-5%2B%20Years-2EA043?style=for-the-badge&logoColor=white)]()
 [![CEH](https://img.shields.io/badge/CEH-Practical-E01E2A?style=for-the-badge&logoColor=white)]()
 [![AWS](https://img.shields.io/badge/AWS-Cloud%20Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)]()
 
@@ -20,7 +20,7 @@
 
 > I find the signal in the noise.
 >
-> 4.5+ years across **blue team operations** and **offensive security** — investigating real incidents, building detection capability, and finding what defenders miss. I combine attacker mindset with defender discipline, and I document every investigation the way I'd want to read it at 3 AM.
+> 5+ years across **blue team operations** and **offensive security** — investigating real incidents, building detection capability, and finding what defenders miss. I combine attacker mindset with defender discipline, and I document every investigation the way I'd want to read it at 3 AM.
 
 **What I'm doing right now:**
 - 🔬 Building a **45-day blue team training portfolio** — hands-on detection engineering, threat hunting, and incident response labs
@@ -229,7 +229,7 @@ www-data compromise → root escalation → PowerShell abuse as LOLBin → SSH l
 <tr>
 <td align="center" width="25%">
 
-### **4.5+**
+### **5+**
 <sub>Years in security</sub>
 
 </td>
@@ -282,4 +282,3 @@ www-data compromise → root escalation → PowerShell abuse as LOLBin → SSH l
 <div align="center">
 <sub>⭐ Star the <a href="https://github.com/Gouravsachdevaa/blue-team-portfolio">portfolio repo</a> if you find the labs useful</sub>
 </div>
-*Open to SOC L2, threat hunting, and detection engineering roles.*
